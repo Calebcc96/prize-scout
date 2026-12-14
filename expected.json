@@ -1,0 +1,7 @@
+{
+  "https://dev.to/challenges/sentry-2026-12-02": {"ai_assistance_allowed": "yes", "free_to_enter": "yes", "verdict": "ENTER"},
+  "https://dev.to/challenges/presage-2026-12-09": {"ai_assistance_allowed": "yes", "free_to_enter": "yes", "verdict": "ENTER"},
+  "https://syntax-hacks-2026.devpost.com/": {"ai_assistance_allowed": "yes", "verdict": "SKIP"},
+  "https://twilio.devpost.com/": {"ai_assistance_allowed": "unclear", "open_worldwide": "yes"},
+  "https://www.kaggle.com/competitions/santa-2026": {"verdict": "NEEDS_HUMAN"}
+}
